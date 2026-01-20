@@ -1,0 +1,21 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Local-only files
+Assets/LocalOnly/
+Assets/**/*.dll
+Assets/**/*.exe
+Assets/**/*.so
+Assets/**/*.dylib
+
+# Visual Studio / Rider
+.vs/
+*.csproj
+*.sln
+UserSettings/
+obj/
